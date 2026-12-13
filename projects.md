@@ -19,9 +19,12 @@ permalink: /projects/
       <div>
         <h3>3:10 AM</h3>
         <p class="meta">Solo developer · Unity 6 / HDRP · Windows PC<br>Steam page live · Demo in development</p>
-        <div class="project-summary">
-          <p>A first-person horror investigation game. I’m building connected evidence/progression, contextual interaction, player-state handling and custom C# Timeline sequences.</p>
-        </div>
+<div class="project-summary" markdown="block">
+
+A first-person horror investigation game. I’m building connected evidence/progression, contextual
+interaction, player-state handling and custom C# Timeline sequences.
+
+</div>
         <div class="links">
           {% include steam-link.html %}
           {% include portfolio-trailer-links.html extended_only=true %}
@@ -41,13 +44,15 @@ permalink: /projects/
       <div>
         <h3>Aberwla</h3>
         <p class="meta">Lead Unity Developer · Animated Technologies<br>Quest/PICO · Unity 2022 / URP · Released March 2025</p>
-        <div class="project-summary">
-          <p>Welsh-language minigames and multiplayer in an explorable town.</p>
-          <ul>
-            <li>Designed and programmed minigames from greybox through production, including Normcore multiplayer.</li>
-            <li>Optimised for 72 FPS on Quest 2/3 and PICO; built platform-switch tooling for approximately 40% faster build preparation. Maintained 99%+ crash-free sessions.</li>
-          </ul>
-        </div>
+<div class="project-summary" markdown="block">
+
+Welsh-language minigames and multiplayer in an explorable town.
+
+- Designed and programmed minigames from greybox through production, including Normcore multiplayer.
+- Optimised for 72 FPS on Quest 2/3 and PICO; built platform-switch tooling for approximately 40%
+  faster build preparation. Maintained 99%+ crash-free sessions.
+
+</div>
         <div class="links">
           <a href="https://www.meta.com/en-gb/experiences/aberwla/9575081185844250/" target="_blank" rel="noopener" aria-describedby="external-link-hint">Meta Quest</a>
           <a href="https://store-global.picoxr.com/global/detail/1/7477528258796486711" target="_blank" rel="noopener" aria-describedby="external-link-hint">PICO Store</a>
@@ -78,13 +83,15 @@ permalink: /projects/
       <div>
         <h3>Cognetic Training Demo</h3>
         <p class="meta">Unity optimisation &amp; audio · Animated Technologies<br>Meta Quest · Unity 2022 / URP · Released July 2025</p>
-        <div class="project-summary">
-          <p>A training demo adapted from a Quest 3 prototype for release on Quest 2.</p>
-          <ul>
-            <li>Profiled and refactored scenes/assets to meet Quest 2 performance budgets.</li>
-            <li>Implemented environment-adaptive audio routing across hall, mountain and underwater environments; handled store submission and release.</li>
-          </ul>
-        </div>
+<div class="project-summary" markdown="block">
+
+A training demo adapted from a Quest 3 prototype for release on Quest 2.
+
+- Profiled and refactored scenes/assets to meet Quest 2 performance budgets.
+- Implemented environment-adaptive audio routing across hall, mountain and underwater environments;
+  handled store submission and release.
+
+</div>
         <div class="links">
           <a href="https://www.meta.com/en-gb/experiences/cognetic-training-demo/24339813342291975/" target="_blank" rel="noopener" aria-describedby="external-link-hint">Meta Quest</a>
         </div>
@@ -112,13 +119,16 @@ permalink: /projects/
         <p class="meta">Unity UI &amp; optimisation · Animated Technologies<br>Android/iOS · Unity 2022 / URP · Released March 2024</p>
       </div>
     </div>
-    <div class="project-summary">
-      <p>An energy-transition application for exploring CES+ sites and future plans.</p>
-      <ul>
-        <li>Built main-menu flows, navigation states and infinitely looping option carousels with responsive swipe controls.</li>
-        <li>Optimised rendering, memory and responsiveness across the whole app and device matrix; fixed runtime/UI issues and owned Android/iOS releases.</li>
-      </ul>
-    </div>
+<div class="project-summary" markdown="block">
+
+An energy-transition application for exploring CES+ sites and future plans.
+
+- Built main-menu flows, navigation states and infinitely looping option carousels with responsive
+  swipe controls.
+- Optimised rendering, memory and responsiveness across the whole app and device matrix; fixed
+  runtime/UI issues and owned Android/iOS releases.
+
+</div>
     <div class="links">
       <a href="https://apps.apple.com/gb/app/centrica-energy-storage/id6473838618" target="_blank" rel="noopener" aria-describedby="external-link-hint">App Store</a>
     </div>
@@ -146,13 +156,16 @@ permalink: /projects/
         <p class="meta">Unity programming · Animated Technologies<br>Android/iOS · Unity 2022 / URP · Released December 2023</p>
       </div>
     </div>
-    <div class="project-summary">
-      <p>A location-based AR application with building previews, tenant profiles and a collectables trail.</p>
-      <ul>
-        <li>Implemented GPS-stabilised AR placement and image-tracked video overlays with loss/reacquire handling.</li>
-        <li>Integrated localisation and runtime locale switching, optimised the project and prepared store releases.</li>
-      </ul>
-    </div>
+<div class="project-summary" markdown="block">
+
+A location-based AR application with building previews, tenant profiles and a collectables trail.
+
+- Implemented GPS-stabilised AR placement and image-tracked video overlays with loss/reacquire
+  handling.
+- Integrated localisation and runtime locale switching, optimised the project and prepared store
+  releases.
+
+</div>
     <div class="links">
       <a href="https://apps.apple.com/gb/app/m-sparc/id1643887893" target="_blank" rel="noopener" aria-describedby="external-link-hint">App Store</a>
     </div>
@@ -178,13 +191,16 @@ permalink: /projects/
         <p class="meta">Unity programming · Animated Technologies<br>Android/iOS · Unity 2022 / URP · Released July 2023</p>
       </div>
     </div>
-    <div class="project-summary">
-      <p>A maritime-history AR application with maps, self-guided trails and badge progression.</p>
-      <ul>
-        <li>Built AR placement, a scroll/zoom map with persisted POI state, and badge conditions, persistence and UI hooks.</li>
-        <li>Implemented menus and in-scene UI; improved startup time and memory use through asset and streaming changes.</li>
-      </ul>
-    </div>
+<div class="project-summary" markdown="block">
+
+A maritime-history AR application with maps, self-guided trails and badge progression.
+
+- Built AR placement, a scroll/zoom map with persisted POI state, and badge conditions, persistence
+  and UI hooks.
+- Implemented menus and in-scene UI; improved startup time and memory use through asset and
+  streaming changes.
+
+</div>
     <div class="links">
       <a href="https://apps.apple.com/gb/app/beneath-the-waves-dan-y-m%C3%B4r/id1660955636" target="_blank" rel="noopener" aria-describedby="external-link-hint">App Store</a>
     </div>
@@ -212,13 +228,15 @@ permalink: /projects/
         <p class="meta">Unity programming · Animated Technologies<br>Android/iOS · Unity 2020 / URP · Released February 2023</p>
       </div>
     </div>
-    <div class="project-summary">
-      <p>An Anglesey AR trail with characters, points of interest and collectable badges.</p>
-      <ul>
-        <li>Implemented audio/playlist playback with looping, fades and scene/UI integration; added runtime localisation.</li>
-        <li>Resolved diagnostics and user-reported issues, prepared builds and handled store submissions.</li>
-      </ul>
-    </div>
+<div class="project-summary" markdown="block">
+
+An Anglesey AR trail with characters, points of interest and collectable badges.
+
+- Implemented audio/playlist playback with looping, fades and scene/UI integration; added runtime
+  localisation.
+- Resolved diagnostics and user-reported issues, prepared builds and handled store submissions.
+
+</div>
     <div class="links">
       <a href="https://apps.apple.com/gb/app/stori-m%C3%B4n/id1645310984" target="_blank" rel="noopener" aria-describedby="external-link-hint">App Store</a>
     </div>
@@ -243,13 +261,15 @@ permalink: /projects/
   <article class="project-entry" id="vr-framework">
     <h3>Animated Technologies VR Framework</h3>
     <p class="meta">Unity programming & tooling · Animated Technologies<br>Unity 6 / URP · Internal framework · Private · October 2025</p>
-    <div class="project-summary">
-      <p>A reusable project foundation for interaction, input, UI and production setup.</p>
-      <ul>
-        <li>Authored reusable interactables with consistent APIs, plus input/controller defaults and UI modules.</li>
-        <li>Built project bootstrap, presets and validators, reducing new-project setup from days to hours.</li>
-      </ul>
-    </div>
+<div class="project-summary" markdown="block">
+
+A reusable project foundation for interaction, input, UI and production setup.
+
+- Authored reusable interactables with consistent APIs, plus input/controller defaults and UI
+  modules.
+- Built project bootstrap, presets and validators, reducing new-project setup from days to hours.
+
+</div>
 
 {% capture owned_vrframework %}
 - **Interaction library (Unity 6)** — authored a consistent set of VR interactables: doors (handle/sliding/push-to-open), drawers, levers/dials/knobs, buttons/keypads, keys/locks, turnable wheels, plus direct & distance grab—with unified APIs and physics tuning to minimise integration bugs.
