@@ -34,7 +34,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font: 400 17px/1.65 Inter, system-ui, sans-serif;
+  font: 400 16px/1.65 Inter, system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -87,11 +87,11 @@ h1 {
 }
 
 h2 {
-  font-size: 26px;
+  font-size: 24px;
 }
 
 h3 {
-  font-size: 23px;
+  font-size: 22px;
 }
 
 strong {
@@ -182,7 +182,7 @@ main[hidden] {
 }
 
 .intro {
-  margin-bottom: 35px;
+  margin-bottom: 28px;
 }
 
 .intro h1 {
@@ -282,12 +282,12 @@ main[hidden] {
 
 .professional {
   border-top: 1px solid var(--line);
-  margin-top: 43px;
-  padding-top: 32px;
+  margin-top: 36px;
+  padding-top: 28px;
 }
 
 .professional > h2 {
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .project {
@@ -380,13 +380,13 @@ main[hidden] {
 }
 
 .about-overview {
-  margin-bottom: 35px;
-  padding-bottom: 32px;
+  margin-bottom: 28px;
+  padding-bottom: 28px;
   border-bottom: 1px solid var(--line);
 }
 
 .about-overview > h2 {
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .bio {
@@ -394,7 +394,7 @@ main[hidden] {
   grid-template-columns: minmax(0, 1fr) 108px;
   gap: 36px;
   align-items: start;
-  margin-bottom: 35px;
+  margin-bottom: 28px;
 }
 
 .bio p {
@@ -621,14 +621,14 @@ main [id] {
 .systems,
 .home-recommendation,
 .page-section {
-  margin-top: 43px;
-  padding-top: 32px;
+  margin-top: 36px;
+  padding-top: 28px;
   border-top: 1px solid var(--line);
 }
 
 .systems>h2,
 .page-section > h2 {
-  margin-bottom: 24px;
+  margin-bottom: 20px;
 }
 
 .system-example + .system-example {
