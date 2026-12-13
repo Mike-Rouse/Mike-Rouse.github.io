@@ -7,20 +7,13 @@ permalink: /about/
 
 <h1 class="about-title">About</h1>
 <nav class="section-links" aria-label="About sections">
+  <a href="#contact">Contact</a>
+  <a href="#about-me-title">About me</a>
   <a href="#experience-title">Experience</a>
   <a href="#tech-snapshot">Skills &amp; education</a>
   <a href="#recommendations">Recommendations</a>
-  <a href="#personal">A bit about me</a>
+  <a href="#personal">Outside of development</a>
 </nav>
-
-<span id="summary" class="anchor-alias" aria-hidden="true"></span>
-<section class="bio" aria-label="Biography">
-  <div class="bio-copy">
-    <p>I build gameplay and reusable systems in Unity/C#. My four years of professional work include minigames, interaction, multiplayer, optimisation and release delivery for shipped VR and mobile AR projects. I’m currently developing <strong>3:10 AM</strong>, a first-person PC horror investigation game.</p>
-    <p>I work in existing codebases and turn briefs into maintainable features, collaborating with designers and artists through implementation, profiling and release.</p>
-  </div>
-  <img class="portrait" src="{{ '/assets/images/headshot.webp' | relative_url }}" width="108" height="108" alt="Mike Rouse">
-</section>
 
 <section id="contact" class="contact" aria-labelledby="contact-title">
   <h2 id="contact-title">Contact</h2>
@@ -32,6 +25,27 @@ permalink: /about/
   <div class="availability">
     UK-based · Permanent or contract
   </div>
+</section>
+
+<span id="summary" class="anchor-alias" aria-hidden="true"></span>
+<section class="about-overview" aria-labelledby="about-me-title">
+  <h2 id="about-me-title">About me</h2>
+  <div class="bio">
+    <div class="bio-copy">
+      <p>I’m a Unity/C# gameplay and systems developer with four years of professional experience designing and implementing gameplay mechanics and reusable systems for shipped projects. I work across both C# and Unity’s wider toolset, from animation, UI and lighting to profiling and optimisation, localisation and Editor tooling.</p>
+      <p>I’m currently developing <strong>3:10 AM</strong>, a first-person PC horror investigation game.</p>
+    </div>
+    <img class="portrait" src="{{ '/assets/images/headshot.webp' | relative_url }}" width="108" height="108" alt="Mike Rouse">
+  </div>
+  <section class="working-approach" id="working-approach" aria-labelledby="working-approach-title">
+    <h3 id="working-approach-title">How I work</h3>
+    <p>I build gameplay mechanics and systems iteratively, writing and debugging C# myself or directing AI-assisted implementation where a team permits it. In either approach, I playtest in Unity, investigate issues and refine the behaviour, feel and integration.</p>
+    <p>Across new and existing Unity codebases, I work from both detailed specifications and loosely defined requirements, turning either into clear implementation tasks and maintainable features. I collaborate with designers, artists and project managers throughout development.</p>
+    <p>When using coding agents, I specify the intended behaviour and constraints, delegate scoped changes, and review and revise the code. I also check interactions with existing systems and maintain the implementation as the project evolves.</p>
+    <div class="links">
+      <a href="{{ '/#interaction-code-excerpts' | relative_url }}">Interaction system: design notes and C# excerpts</a>
+    </div>
+  </section>
 </section>
 
 <section class="experience" aria-labelledby="experience-title">
@@ -74,15 +88,15 @@ permalink: /about/
   <div class="skills-grid">
     <div>
       <h3>Gameplay &amp; systems</h3>
-      <p>C#, reusable interaction and gameplay components, ScriptableObjects, UI/state, input, audio and Normcore multiplayer.</p>
+      <p>C#, reusable gameplay and interaction systems, physics, NavMesh AI/navigation, ScriptableObjects, UI/state, input, audio and Normcore multiplayer.</p>
     </div>
     <div>
       <h3>Unity &amp; PC development</h3>
-      <p>Unity 6, HDRP/URP, custom Timeline tracks, Cinemachine, uGUI and the Input System.</p>
+      <p>Unity 6, HDRP/URP, lighting, animation, custom Timeline tracks, Cinemachine, uGUI and the Input System.</p>
     </div>
     <div>
       <h3>Production &amp; optimisation</h3>
-      <p>Unity Profiler, Addressables, editor/build tooling, Cloud Diagnostics, localisation, release support and Unity Version Control.</p>
+      <p>Unity Profiler, Addressables, editor/build tooling, technical documentation, Cloud Diagnostics, localisation, release support and Unity Version Control.</p>
     </div>
   </div>
   <p class="supporting-tools"><strong>Additional XR/AR tools:</strong> XR Interaction Toolkit, OpenXR and AR Foundation.</p>
@@ -173,7 +187,7 @@ permalink: /about/
 </section>
 
 <section class="page-section personal" id="personal" aria-labelledby="personal-title">
-  <h2 id="personal-title">A bit about me</h2>
+  <h2 id="personal-title">Outside of development</h2>
   <p>Before becoming a developer, I worked in professional kitchens, including as a head chef. I later studied computing at Bangor University.</p>
   <p>Outside Unity, I’m usually out in Gwynedd with a camera, training at home, or getting absorbed in a game. I tend to gravitate towards horror, survival and atmosphere-driven games, which feeds into the kind of PC gameplay I like building.</p>
   <p>Some favourites include Alien: Isolation, Visage, Valheim, God of War Ragnarök and The Long Dark.</p>

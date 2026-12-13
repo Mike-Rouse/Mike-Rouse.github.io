@@ -379,6 +379,16 @@ main[hidden] {
   font-size: 15px;
 }
 
+.about-overview {
+  margin-bottom: 35px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+
+.about-overview > h2 {
+  margin-bottom: 24px;
+}
+
 .bio {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 108px;
@@ -389,6 +399,19 @@ main[hidden] {
 
 .bio p {
   max-width: 720px;
+}
+
+.working-approach h3 {
+  margin-bottom: 16px;
+  font-size: 21px;
+}
+
+.working-approach p + p {
+  margin-top: 16px;
+}
+
+.working-approach .links {
+  margin-top: 20px;
 }
 
 .portrait {
@@ -1217,6 +1240,15 @@ pre.highlight:focus-visible {
     font-size: 22px;
   }
 
+  .about-overview {
+    margin-bottom: 29px;
+    padding-bottom: 26px;
+  }
+
+  .about-overview > h2 {
+    margin-bottom: 20px;
+  }
+
   .bio {
     grid-template-columns: 1fr;
     gap: 20px;
@@ -1226,6 +1258,10 @@ pre.highlight:focus-visible {
   .bio p {
     font-size: 16px;
     line-height: 1.65;
+  }
+
+  .working-approach p {
+    font-size: 16px;
   }
 
   .portrait {
