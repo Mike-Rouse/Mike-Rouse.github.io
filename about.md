@@ -51,17 +51,16 @@ I’m currently developing **3:10 AM**, a first-person PC horror investigation g
 <section class="working-approach" id="working-approach" aria-labelledby="working-approach-title" markdown="block">
 <h3 id="working-approach-title">How I work</h3>
 
-I build gameplay mechanics and systems iteratively, writing and debugging C# myself or directing
-AI-assisted implementation where a team permits it. In either approach, I playtest in Unity,
-investigate issues and refine the behaviour, feel and integration.
+I design gameplay mechanics and systems, and write and debug their C# implementation. Where a team
+permits AI coding tools, I can also direct coding agents to implement scoped changes. I define the
+intended behaviour, constraints and integration requirements, then review and revise the code. In
+either approach, I playtest in Unity, check interactions with existing systems, and iterate on
+behaviour, feel and reliability. I’m responsible for understanding, debugging and maintaining the
+resulting code.
 
 Across new and existing Unity codebases, I work from both detailed specifications and loosely
 defined requirements, turning either into clear implementation tasks and maintainable features. I
 collaborate with designers, artists and project managers throughout development.
-
-When using coding agents, I specify the intended behaviour and constraints, delegate scoped changes,
-and review and revise the code. I also check interactions with existing systems and maintain the
-implementation as the project evolves.
 
 <div class="links">
   <a href="{{ '/#interaction-code-excerpts' | relative_url }}">Interaction system: design notes and C# excerpts</a>
