@@ -6,13 +6,18 @@ permalink: /about/
 ---
 
 <h1 class="about-title">About</h1>
-<nav class="section-links" aria-label="About sections">
-  <a href="#contact">Contact</a>
-  <a href="#about-me-title">About me</a>
-  <a href="#experience-title">Experience</a>
-  <a href="#tech-snapshot">Skills &amp; education</a>
-  <a href="#recommendations">Recommendations</a>
-  <a href="#personal">Outside of development</a>
+<nav class="page-navigation" aria-label="About sections">
+  <button class="section-toggle" type="button" aria-expanded="false" aria-controls="page-section-links" hidden>
+    On this page
+  </button>
+  <div class="section-links" id="page-section-links">
+    <a href="#contact">Contact</a>
+    <a href="#about-me-title">About me</a>
+    <a href="#experience-title">Experience</a>
+    <a href="#tech-snapshot">Skills &amp; education</a>
+    <a href="#recommendations">Recommendations</a>
+    <a href="#personal">Outside of development</a>
+  </div>
 </nav>
 
 <section id="contact" class="contact" aria-labelledby="contact-title">

@@ -100,6 +100,7 @@ strong {
 
 p {
   max-width: 760px;
+  text-wrap: pretty;
 }
 
 .meta {
@@ -303,6 +304,7 @@ main[hidden] {
 
 .project .meta {
   margin-bottom: 12px;
+  font-size: 14px;
 }
 
 .project p {
@@ -789,12 +791,20 @@ blockquote p:last-child {
 
 // Projects index
 
+.page-navigation {
+  margin: 20px 0 29px;
+}
+
 .section-links {
   font-size: 15px;
   display: flex;
   flex-wrap: wrap;
   gap: 10px 24px;
-  margin: 20px 0 29px;
+}
+
+.section-toggle[hidden],
+.section-links[hidden] {
+  display: none;
 }
 
 .page-heading {
@@ -1192,10 +1202,6 @@ pre.highlight:focus-visible {
     gap: 18px;
   }
 
-  .project h3 {
-    font-size: 23px;
-  }
-
   .project p,
   .project ul {
     font-size: 16px;
@@ -1357,6 +1363,48 @@ pre.highlight:focus-visible {
   .section-links {
     font-size: 14px;
     gap: 10px 20px;
+  }
+
+  .section-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--panel);
+    color: var(--accent);
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .section-toggle::after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    margin: -4px 3px 0 12px;
+  }
+
+  .section-toggle[aria-expanded="true"]::after {
+    transform: rotate(225deg);
+    margin-top: 4px;
+  }
+
+  .section-toggle + .section-links {
+    padding: 12px 0 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+  }
+
+  .section-links a {
+    padding: 10px 0;
   }
 
   .mm-details {

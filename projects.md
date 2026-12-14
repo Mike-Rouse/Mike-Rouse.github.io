@@ -6,10 +6,15 @@ permalink: /projects/
 ---
 
 <h1 class="page-heading">Projects</h1>
-<nav class="section-links" aria-label="Project categories">
-  <a href="#in-development">In development</a>
-  <a href="#projects-chronological">Released projects</a>
-  <a href="#internal-tools">Internal tools &amp; frameworks</a>
+<nav class="page-navigation" aria-label="Project categories">
+  <button class="section-toggle" type="button" aria-expanded="false" aria-controls="page-section-links" hidden>
+    On this page
+  </button>
+  <div class="section-links" id="page-section-links">
+    <a href="#in-development">In development</a>
+    <a href="#projects-chronological">Released projects</a>
+    <a href="#internal-tools">Internal tools &amp; frameworks</a>
+  </div>
 </nav>
 <section class="index-section" id="in-development" aria-labelledby="development-title">
   <h2 id="development-title">In development</h2>

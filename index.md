@@ -14,10 +14,15 @@ investigation game.
 
 </section>
 
-<nav class="section-links" aria-label="Home sections">
-  <a href="#three-ten-am">Technical Showcase</a>
-  <a href="#professional-work">Professional work</a>
-  <a href="#systems">Gameplay systems</a>
+<nav class="page-navigation" aria-label="Home sections">
+  <button class="section-toggle" type="button" aria-expanded="false" aria-controls="page-section-links" hidden>
+    On this page
+  </button>
+  <div class="section-links" id="page-section-links">
+    <a href="#three-ten-am">Technical Showcase</a>
+    <a href="#professional-work">Professional work</a>
+    <a href="#systems">Gameplay systems</a>
+  </div>
 </nav>
 <span id="featured" class="anchor-alias" aria-hidden="true"></span>
 <section id="three-ten-am" aria-labelledby="showcase-title" markdown="block">
