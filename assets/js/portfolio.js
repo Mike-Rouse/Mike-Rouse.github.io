@@ -71,6 +71,62 @@ function initialiseSectionNavigation() {
   updateLayout();
 }
 
+function initialiseYouTubePlayers() {
+  const frames = document.querySelectorAll('.video-player iframe');
+  if (frames.length < 2) {
+    return;
+  }
+
+  const players = new Set();
+
+  function pauseOtherVideos(event) {
+    if (event.data !== YT.PlayerState.PLAYING) {
+      return;
+    }
+
+    players.forEach((player) => {
+      if (player === event.target) {
+        return;
+      }
+
+      const state = player.getPlayerState();
+      if (state === YT.PlayerState.PLAYING || state === YT.PlayerState.BUFFERING) {
+        player.pauseVideo();
+      }
+    });
+  }
+
+  function connectPlayers() {
+    frames.forEach((frame) => {
+      new YT.Player(frame, {
+        events: {
+          onReady: (event) => players.add(event.target),
+          onStateChange: pauseOtherVideos
+        }
+      });
+    });
+  }
+
+  // The preview may use a different origin from the published GitHub Pages site.
+  frames.forEach((frame) => {
+    const url = new URL(frame.src);
+    if (url.searchParams.get('origin') !== window.location.origin) {
+      url.searchParams.set('origin', window.location.origin);
+      frame.src = url.href;
+    }
+  });
+
+  if (window.YT?.Player) {
+    connectPlayers();
+  } else {
+    window.onYouTubeIframeAPIReady = connectPlayers;
+    const script = document.createElement('script');
+    script.src = 'https://www.youtube.com/iframe_api';
+    script.async = true;
+    document.head.append(script);
+  }
+}
+
 // Keep incoming links to code and full recommendations useful inside disclosures.
 function revealFragmentTarget() {
   let targetId;
@@ -106,5 +162,6 @@ function revealFragmentTarget() {
 addExternalLinkIndicators();
 makeSourceCodeKeyboardAccessible();
 initialiseSectionNavigation();
+initialiseYouTubePlayers();
 window.addEventListener('hashchange', revealFragmentTarget);
 revealFragmentTarget();

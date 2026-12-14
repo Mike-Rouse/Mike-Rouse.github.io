@@ -3,7 +3,8 @@
   {% if media.youtube_id and media.youtube_id != "" %}
   <div class="poster video-player">
     <iframe
-      src="https://www.youtube-nocookie.com/embed/{{ media.youtube_id | escape }}?rel=0"
+      id="video-{{ include.key | slugify }}"
+      src="https://www.youtube-nocookie.com/embed/{{ media.youtube_id | escape }}?rel=0&amp;enablejsapi=1&amp;origin={{ site.url | url_encode }}"
       title="{{ media.title | escape }}"
       width="960"
       height="540"
