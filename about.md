@@ -76,10 +76,9 @@ collaborate with designers, artists and project managers throughout development.
 <h3>Independent Unity Gameplay / Systems Developer</h3>
 <p class="employer">Independent project work · Windows PC</p>
 
-Developing 3:10 AM in Unity 6/HDRP alongside my search for permanent and contract Unity roles. Built
-connected investigation and evidence systems, contextual interaction, player-state handling and
-custom C# Timeline tracks. As the solo developer, I also handle game and level design, lighting,
-cutscene animation, sound design and UI design.
+Developing 3:10 AM in Unity 6/HDRP. Built connected investigation and evidence systems,
+contextual interaction, player-state handling and custom C# Timeline tracks. As the solo developer,
+I also handle game and level design, lighting, cutscene animation, sound design and UI design.
 
 Steam page live; demo in development.
 
